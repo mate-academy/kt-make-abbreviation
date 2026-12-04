@@ -1,6 +1,5 @@
 package mate.academy
 
 fun makeAbbr(source: String) : String {
-    // implement this function
-    return ""
+    return source.split(" ").map { i -> i.firstOrNull()?.uppercaseChar() }.joinToString("")
 }
